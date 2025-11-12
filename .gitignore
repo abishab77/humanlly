@@ -25,3 +25,6 @@ dist-ssr
 
 # Documentation folder
 documentation/
+
+# Kiro IDE folder
+.kiro/
