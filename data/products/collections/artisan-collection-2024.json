@@ -1,0 +1,18 @@
+{
+  "id": "artisan-collection-2024",
+  "name": "Artisan Stories Collection 2024",
+  "description": "A curated collection showcasing the finest traditional craftsmanship from Indian artisans, celebrating heritage techniques and sustainable practices",
+  "products": [
+    "organic-cotton-saree-indigo",
+    "hemp-canvas-messenger-bag"
+  ],
+  "featured_image": {
+    "url": "/images/collections/artisan-collection-2024/featured.jpg",
+    "alt": "Artisan Stories Collection 2024",
+    "caption": "Celebrating traditional craftsmanship and sustainable fashion"
+  },
+  "season": "Year-round",
+  "theme": "Traditional Craftsmanship",
+  "created_at": "2024-10-30T12:00:00.000Z",
+  "updated_at": "2024-10-30T12:00:00.000Z"
+}

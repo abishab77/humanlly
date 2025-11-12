@@ -1,0 +1,600 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Product Schema - 13 Section Template",
+  "description": "Comprehensive product schema for Humanly/Woven with Love products following the 13-section template",
+  "type": "object",
+  "required": [
+    "id",
+    "basic_info",
+    "visual_content",
+    "product_details",
+    "materials_composition",
+    "sustainability_metrics",
+    "size_specifications",
+    "care_instructions",
+    "manufacturing_info",
+    "pricing_availability",
+    "quality_certifications",
+    "social_impact",
+    "metadata"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Unique product identifier (kebab-case)"
+    },
+    "basic_info": {
+      "type": "object",
+      "required": ["name", "description", "category", "subcategory"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Product name"
+        },
+        "short_description": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Brief product description for listings"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 10,
+          "description": "Detailed product description"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["clothing", "accessories", "home-textiles", "bags", "footwear"],
+          "description": "Primary product category"
+        },
+        "subcategory": {
+          "type": "string",
+          "description": "Specific product subcategory"
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Product tags for search and filtering"
+        },
+        "sku": {
+          "type": "string",
+          "description": "Stock Keeping Unit identifier"
+        }
+      }
+    },
+    "visual_content": {
+      "type": "object",
+      "required": ["primary_image"],
+      "properties": {
+        "primary_image": {
+          "type": "object",
+          "required": ["url", "alt"],
+          "properties": {
+            "url": { "type": "string", "format": "uri" },
+            "alt": { "type": "string" },
+            "caption": { "type": "string" }
+          }
+        },
+        "gallery_images": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["url", "alt"],
+            "properties": {
+              "url": { "type": "string", "format": "uri" },
+              "alt": { "type": "string" },
+              "caption": { "type": "string" },
+              "type": { "type": "string", "enum": ["detail", "lifestyle", "back", "side", "texture"] }
+            }
+          }
+        },
+        "videos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": { "type": "string", "format": "uri" },
+              "thumbnail": { "type": "string", "format": "uri" },
+              "title": { "type": "string" },
+              "duration": { "type": "integer" },
+              "type": { "type": "string", "enum": ["product-demo", "behind-scenes", "styling", "care-guide"] }
+            }
+          }
+        },
+        "360_view": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "images": {
+              "type": "array",
+              "items": { "type": "string", "format": "uri" }
+            }
+          }
+        }
+      }
+    },
+    "product_details": {
+      "type": "object",
+      "required": ["dimensions", "weight"],
+      "properties": {
+        "dimensions": {
+          "type": "object",
+          "properties": {
+            "length": { "type": "number" },
+            "width": { "type": "number" },
+            "height": { "type": "number" },
+            "unit": { "type": "string", "enum": ["cm", "inch"] }
+          }
+        },
+        "weight": {
+          "type": "object",
+          "properties": {
+            "value": { "type": "number" },
+            "unit": { "type": "string", "enum": ["kg", "g", "lb", "oz"] }
+          }
+        },
+        "colors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "hex_code": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+              "pantone_code": { "type": "string" },
+              "available": { "type": "boolean" }
+            }
+          }
+        },
+        "patterns": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "style_features": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Special style features like pockets, collars, etc."
+        }
+      }
+    },
+    "materials_composition": {
+      "type": "object",
+      "required": ["primary_material"],
+      "properties": {
+        "primary_material": {
+          "type": "object",
+          "required": ["name", "percentage"],
+          "properties": {
+            "name": { "type": "string" },
+            "percentage": { "type": "number", "minimum": 0, "maximum": 100 },
+            "origin": { "type": "string" },
+            "certification": { "type": "string" }
+          }
+        },
+        "secondary_materials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "percentage"],
+            "properties": {
+              "name": { "type": "string" },
+              "percentage": { "type": "number", "minimum": 0, "maximum": 100 },
+              "origin": { "type": "string" },
+              "purpose": { "type": "string" }
+            }
+          }
+        },
+        "fabric_properties": {
+          "type": "object",
+          "properties": {
+            "breathability": { "type": "string", "enum": ["low", "medium", "high"] },
+            "stretch": { "type": "string", "enum": ["none", "slight", "moderate", "high"] },
+            "durability": { "type": "string", "enum": ["low", "medium", "high"] },
+            "water_resistance": { "type": "boolean" },
+            "texture": { "type": "string" }
+          }
+        },
+        "yarn_details": {
+          "type": "object",
+          "properties": {
+            "count": { "type": "string" },
+            "twist": { "type": "string" },
+            "construction": { "type": "string" }
+          }
+        }
+      }
+    },
+    "sustainability_metrics": {
+      "type": "object",
+      "properties": {
+        "eco_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Overall sustainability score (0-100)"
+        },
+        "carbon_footprint": {
+          "type": "object",
+          "properties": {
+            "total_kg_co2": { "type": "number" },
+            "breakdown": {
+              "type": "object",
+              "properties": {
+                "material_production": { "type": "number" },
+                "manufacturing": { "type": "number" },
+                "transportation": { "type": "number" }
+              }
+            }
+          }
+        },
+        "water_usage": {
+          "type": "object",
+          "properties": {
+            "total_liters": { "type": "number" },
+            "water_recycled_percentage": { "type": "number" }
+          }
+        },
+        "waste_reduction": {
+          "type": "object",
+          "properties": {
+            "zero_waste_production": { "type": "boolean" },
+            "recycled_content_percentage": { "type": "number" },
+            "recyclable_percentage": { "type": "number" }
+          }
+        },
+        "certifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "issuer": { "type": "string" },
+              "certificate_url": { "type": "string", "format": "uri" },
+              "expiry_date": { "type": "string", "format": "date" }
+            }
+          }
+        }
+      }
+    },
+    "size_specifications": {
+      "type": "object",
+      "properties": {
+        "available_sizes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["size", "measurements"],
+            "properties": {
+              "size": { "type": "string" },
+              "measurements": {
+                "type": "object",
+                "properties": {
+                  "chest": { "type": "number" },
+                  "waist": { "type": "number" },
+                  "length": { "type": "number" },
+                  "sleeve": { "type": "number" },
+                  "unit": { "type": "string", "enum": ["cm", "inch"] }
+                }
+              },
+              "fit_description": { "type": "string" },
+              "stock_quantity": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "size_chart_image": {
+          "type": "string",
+          "format": "uri",
+          "description": "URL to size chart image"
+        },
+        "fit_guide": {
+          "type": "object",
+          "properties": {
+            "fit_type": { "type": "string", "enum": ["slim", "regular", "relaxed", "oversized"] },
+            "model_stats": {
+              "type": "object",
+              "properties": {
+                "height": { "type": "string" },
+                "chest": { "type": "string" },
+                "waist": { "type": "string" },
+                "wearing_size": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "care_instructions": {
+      "type": "object",
+      "required": ["washing", "drying"],
+      "properties": {
+        "washing": {
+          "type": "object",
+          "properties": {
+            "temperature": { "type": "string" },
+            "cycle": { "type": "string", "enum": ["gentle", "normal", "delicate", "hand-wash"] },
+            "detergent_type": { "type": "string" },
+            "special_instructions": { "type": "string" }
+          }
+        },
+        "drying": {
+          "type": "object",
+          "properties": {
+            "method": { "type": "string", "enum": ["air-dry", "tumble-dry-low", "tumble-dry-medium", "do-not-tumble-dry"] },
+            "special_instructions": { "type": "string" }
+          }
+        },
+        "ironing": {
+          "type": "object",
+          "properties": {
+            "temperature": { "type": "string", "enum": ["low", "medium", "high", "do-not-iron"] },
+            "steam": { "type": "boolean" },
+            "special_instructions": { "type": "string" }
+          }
+        },
+        "dry_cleaning": {
+          "type": "object",
+          "properties": {
+            "recommended": { "type": "boolean" },
+            "solvent_type": { "type": "string" },
+            "special_instructions": { "type": "string" }
+          }
+        },
+        "storage": {
+          "type": "object",
+          "properties": {
+            "method": { "type": "string", "enum": ["hanging", "folding", "flat"] },
+            "climate_requirements": { "type": "string" },
+            "special_instructions": { "type": "string" }
+          }
+        },
+        "care_symbols": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "symbol": { "type": "string" },
+              "meaning": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "manufacturing_info": {
+      "type": "object",
+      "properties": {
+        "manufacturer": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "location": { "type": "string" },
+            "certifications": { "type": "array", "items": { "type": "string" } },
+            "contact_info": { "type": "string" }
+          }
+        },
+        "production_details": {
+          "type": "object",
+          "properties": {
+            "technique": { "type": "string" },
+            "machinery_used": { "type": "array", "items": { "type": "string" } },
+            "production_time": { "type": "string" },
+            "batch_size": { "type": "integer" }
+          }
+        },
+        "artisan_story": {
+          "type": "object",
+          "properties": {
+            "artisan_name": { "type": "string" },
+            "experience_years": { "type": "integer" },
+            "specialty": { "type": "string" },
+            "story": { "type": "string" },
+            "photo": { "type": "string", "format": "uri" }
+          }
+        },
+        "quality_control": {
+          "type": "object",
+          "properties": {
+            "inspection_points": { "type": "array", "items": { "type": "string" } },
+            "quality_standards": { "type": "array", "items": { "type": "string" } },
+            "defect_rate": { "type": "number" }
+          }
+        }
+      }
+    },
+    "pricing_availability": {
+      "type": "object",
+      "required": ["base_price", "currency"],
+      "properties": {
+        "base_price": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Base price in specified currency"
+        },
+        "currency": {
+          "type": "string",
+          "enum": ["USD", "EUR", "GBP", "INR"],
+          "description": "Currency code"
+        },
+        "pricing_tiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "quantity_min": { "type": "integer" },
+              "quantity_max": { "type": "integer" },
+              "price": { "type": "number" },
+              "discount_percentage": { "type": "number" }
+            }
+          }
+        },
+        "availability": {
+          "type": "object",
+          "properties": {
+            "in_stock": { "type": "boolean" },
+            "stock_level": { "type": "string", "enum": ["high", "medium", "low", "out-of-stock"] },
+            "estimated_restock": { "type": "string", "format": "date" },
+            "pre_order": { "type": "boolean" },
+            "made_to_order": { "type": "boolean" },
+            "lead_time_days": { "type": "integer" }
+          }
+        },
+        "shipping": {
+          "type": "object",
+          "properties": {
+            "weight_kg": { "type": "number" },
+            "dimensions_cm": {
+              "type": "object",
+              "properties": {
+                "length": { "type": "number" },
+                "width": { "type": "number" },
+                "height": { "type": "number" }
+              }
+            },
+            "shipping_class": { "type": "string" },
+            "fragile": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "quality_certifications": {
+      "type": "object",
+      "properties": {
+        "textile_standards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "standard": { "type": "string" },
+              "certified_by": { "type": "string" },
+              "certificate_number": { "type": "string" },
+              "valid_until": { "type": "string", "format": "date" },
+              "certificate_url": { "type": "string", "format": "uri" }
+            }
+          }
+        },
+        "safety_certifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "certification": { "type": "string" },
+              "standard": { "type": "string" },
+              "test_results": { "type": "string", "format": "uri" }
+            }
+          }
+        },
+        "quality_awards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "award_name": { "type": "string" },
+              "issuing_body": { "type": "string" },
+              "year": { "type": "integer" },
+              "description": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "social_impact": {
+      "type": "object",
+      "properties": {
+        "fair_trade": {
+          "type": "object",
+          "properties": {
+            "certified": { "type": "boolean" },
+            "certification_body": { "type": "string" },
+            "premium_paid": { "type": "number" },
+            "community_projects": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "worker_welfare": {
+          "type": "object",
+          "properties": {
+            "fair_wages": { "type": "boolean" },
+            "safe_working_conditions": { "type": "boolean" },
+            "training_programs": { "type": "array", "items": { "type": "string" } },
+            "benefits_provided": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "community_impact": {
+          "type": "object",
+          "properties": {
+            "local_employment": { "type": "integer" },
+            "skill_development": { "type": "array", "items": { "type": "string" } },
+            "community_investments": { "type": "array", "items": { "type": "string" } },
+            "cultural_preservation": { "type": "string" }
+          }
+        },
+        "supply_chain_transparency": {
+          "type": "object",
+          "properties": {
+            "traceability_score": { "type": "number", "minimum": 0, "maximum": 100 },
+            "supplier_audits": { "type": "boolean" },
+            "public_supplier_list": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["created_at", "version"],
+      "properties": {
+        "created_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Product creation timestamp"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update timestamp"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$",
+          "description": "Version number (semantic versioning)"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "review", "published", "archived"],
+          "description": "Product status"
+        },
+        "seo": {
+          "type": "object",
+          "properties": {
+            "meta_title": { "type": "string", "maxLength": 60 },
+            "meta_description": { "type": "string", "maxLength": 160 },
+            "keywords": { "type": "array", "items": { "type": "string" } },
+            "canonical_url": { "type": "string", "format": "uri" }
+          }
+        },
+        "analytics": {
+          "type": "object",
+          "properties": {
+            "track_inventory": { "type": "boolean" },
+            "track_performance": { "type": "boolean" },
+            "custom_events": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "localization": {
+          "type": "object",
+          "properties": {
+            "default_language": { "type": "string" },
+            "available_languages": { "type": "array", "items": { "type": "string" } },
+            "translations": {
+              "type": "object",
+              "patternProperties": {
+                "^[a-z]{2}(-[A-Z]{2})?$": {
+                  "type": "object",
+                  "description": "Language-specific translations"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 258 42% 33%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 258 42% 33%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 258 42% 33%;
+
+    --primary: 258 42% 33%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 45 92% 62%;
+    --secondary-foreground: 258 42% 33%;
+
+    --muted: 258 20% 90%;
+    --muted-foreground: 258 15% 50%;
+
+    --accent: 45 92% 62%;
+    --accent-foreground: 258 42% 33%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 258 20% 90%;
+    --input: 258 20% 90%;
+    --ring: 258 42% 33%;
+
+    --radius: 0.75rem;
+    
+    /* Custom brand colors - Humanlly Palette */
+    --minsk: 258 42% 33%;        /* #3d3377 - Primary Purple */
+    --casablanca: 45 92% 62%;    /* #f7bd45 - Primary Yellow */
+    --amethyst-smoke: 258 16% 67%; /* #a69bb9 - Light Purple */
+    --minsk-dark: 258 42% 25%;   /* Darker purple for hover states */
+    --casablanca-dark: 45 92% 50%; /* Darker yellow for hover states */
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(258 42% 33% / 0.95) 0%, hsl(258 42% 45% / 0.9) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(258 42% 33%) 0%, hsl(45 92% 62%) 100%);
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(258 20% 97%) 100%);
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsl(258 42% 33% / 0.08);
+    --shadow-hover: 0 8px 30px hsl(258 42% 33% / 0.12);
+    
+    /* Animations */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 258 42% 33%;
+
+    --sidebar-primary: 258 42% 33%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 258 20% 95%;
+
+    --sidebar-accent-foreground: 258 42% 33%;
+
+    --sidebar-border: 258 20% 91%;
+
+    --sidebar-ring: 258 42% 33%;
+  }
+
+  .dark {
+    --background: 258 42% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 258 42% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 258 42% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 45 92% 62%;
+    --primary-foreground: 258 42% 15%;
+
+    --secondary: 258 30% 20%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 258 30% 20%;
+    --muted-foreground: 258 16% 67%;
+
+    --accent: 45 92% 62%;
+    --accent-foreground: 258 42% 15%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 258 30% 20%;
+    --input: 258 30% 20%;
+    --ring: 45 92% 62%;
+  }
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+  
+  /* Custom small scrollbar */
+  .custom-scrollbar::-webkit-scrollbar {
+    height: 8px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+    border-radius: 4px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary) / 0.3);
+    border-radius: 4px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary) / 0.5);
+  }
+  
+  /* Firefox scrollbar */
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--primary) / 0.3) hsl(var(--muted));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Lato', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}

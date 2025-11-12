@@ -1,0 +1,263 @@
+{
+  "id": "hemp-canvas-messenger-bag",
+  "basic_info": {
+    "name": "Hemp Canvas Messenger Bag",
+    "short_description": "Durable messenger bag made from 100% hemp canvas with leather accents, perfect for daily commuting",
+    "description": "This versatile messenger bag combines the durability of hemp canvas with the elegance of vegetable-tanned leather accents. Designed for the modern professional who values sustainability without compromising on style. The spacious main compartment features a padded laptop sleeve, while multiple pockets keep your essentials organized. Each bag is handcrafted by skilled artisans using traditional techniques, ensuring longevity and unique character.",
+    "category": "bags",
+    "subcategory": "messenger-bags",
+    "tags": [
+      "hemp",
+      "canvas",
+      "messenger",
+      "laptop-bag",
+      "sustainable",
+      "vegan-friendly",
+      "handcrafted",
+      "professional"
+    ],
+    "sku": "HWL-BAG-MSG-002"
+  },
+  "visual_content": {
+    "primary_image": {
+      "url": "/images/products/hemp-canvas-messenger-bag/primary.jpg",
+      "alt": "Hemp Canvas Messenger Bag - Front View",
+      "caption": "Sustainable hemp canvas messenger bag with leather accents"
+    },
+    "gallery_images": [
+      {
+        "url": "/images/products/hemp-canvas-messenger-bag/side.jpg",
+        "alt": "Side profile view",
+        "caption": "Spacious side profile with adjustable strap",
+        "type": "side"
+      },
+      {
+        "url": "/images/products/hemp-canvas-messenger-bag/interior.jpg",
+        "alt": "Interior compartments",
+        "caption": "Organized interior with laptop sleeve and pockets",
+        "type": "detail"
+      },
+      {
+        "url": "/images/products/hemp-canvas-messenger-bag/lifestyle.jpg",
+        "alt": "Professional using the bag",
+        "caption": "Perfect for modern professionals",
+        "type": "lifestyle"
+      }
+    ]
+  },
+  "product_details": {
+    "dimensions": {
+      "length": 38,
+      "width": 28,
+      "height": 12,
+      "unit": "cm"
+    },
+    "weight": {
+      "value": 850,
+      "unit": "g"
+    },
+    "colors": [
+      {
+        "name": "Natural Hemp",
+        "hex_code": "#8B7355",
+        "available": true
+      },
+      {
+        "name": "Charcoal Hemp",
+        "hex_code": "#36454F",
+        "available": true
+      }
+    ],
+    "style_features": [
+      "Adjustable shoulder strap",
+      "Padded laptop compartment (up to 15\")",
+      "Multiple interior pockets",
+      "Magnetic closure flap",
+      "Leather accent details",
+      "Water-resistant coating"
+    ]
+  },
+  "materials_composition": {
+    "primary_material": {
+      "name": "Hemp Canvas",
+      "percentage": 85,
+      "origin": "Uttarakhand, India",
+      "certification": "Organic Certified"
+    },
+    "secondary_materials": [
+      {
+        "name": "Vegetable-tanned Leather",
+        "percentage": 10,
+        "origin": "Tamil Nadu, India",
+        "purpose": "Accent details and reinforcement"
+      },
+      {
+        "name": "Recycled Polyester Lining",
+        "percentage": 5,
+        "origin": "India",
+        "purpose": "Interior lining"
+      }
+    ],
+    "fabric_properties": {
+      "breathability": "medium",
+      "stretch": "none",
+      "durability": "high",
+      "water_resistance": true,
+      "texture": "Canvas weave with natural texture"
+    }
+  },
+  "sustainability_metrics": {
+    "eco_score": 88,
+    "carbon_footprint": {
+      "total_kg_co2": 4.2,
+      "breakdown": {
+        "material_production": 2.1,
+        "manufacturing": 1.3,
+        "transportation": 0.8
+      }
+    },
+    "water_usage": {
+      "total_liters": 45,
+      "water_recycled_percentage": 60
+    },
+    "waste_reduction": {
+      "zero_waste_production": false,
+      "recycled_content_percentage": 15,
+      "recyclable_percentage": 85
+    },
+    "certifications": [
+      {
+        "name": "Organic Content Standard (OCS)",
+        "issuer": "Textile Exchange",
+        "certificate_url": "/certificates/ocs-certificate.pdf",
+        "expiry_date": "2025-08-31"
+      }
+    ]
+  },
+  "size_specifications": {
+    "available_sizes": [
+      {
+        "size": "Standard",
+        "measurements": {
+          "length": 38,
+          "width": 28,
+          "height": 12,
+          "unit": "cm"
+        },
+        "fit_description": "Fits laptops up to 15 inches, spacious for daily essentials",
+        "stock_quantity": 25
+      }
+    ]
+  },
+  "care_instructions": {
+    "washing": {
+      "temperature": "Cold water spot cleaning only",
+      "cycle": "hand-wash",
+      "detergent_type": "Mild soap for canvas",
+      "special_instructions": "Do not machine wash. Spot clean with damp cloth and mild soap."
+    },
+    "drying": {
+      "method": "air-dry",
+      "special_instructions": "Air dry completely before storage. Stuff with paper to maintain shape while drying."
+    },
+    "storage": {
+      "method": "hanging",
+      "climate_requirements": "Cool, dry place",
+      "special_instructions": "Store in dust bag when not in use. Keep leather conditioned with natural leather balm."
+    }
+  },
+  "manufacturing_info": {
+    "manufacturer": {
+      "name": "Himalayan Hemp Crafts",
+      "location": "Dehradun, Uttarakhand, India",
+      "certifications": [
+        "Organic Content Standard",
+        "Fair Trade Certified"
+      ]
+    },
+    "production_details": {
+      "technique": "Traditional canvas construction with modern functionality",
+      "production_time": "7 days",
+      "batch_size": 50
+    },
+    "artisan_story": {
+      "artisan_name": "Raj Kumar",
+      "experience_years": 18,
+      "specialty": "Hemp canvas bag construction",
+      "story": "Raj Kumar has been crafting hemp products for nearly two decades, combining traditional techniques with modern design needs. His workshop employs 8 local artisans and focuses on sustainable materials."
+    }
+  },
+  "pricing_availability": {
+    "base_price": 125,
+    "currency": "USD",
+    "availability": {
+      "in_stock": true,
+      "stock_level": "high",
+      "made_to_order": false,
+      "lead_time_days": 2
+    },
+    "shipping": {
+      "weight_kg": 1.0,
+      "dimensions_cm": {
+        "length": 40,
+        "width": 30,
+        "height": 15
+      },
+      "shipping_class": "standard",
+      "fragile": false
+    }
+  },
+  "quality_certifications": {
+    "textile_standards": [
+      {
+        "standard": "Organic Content Standard (OCS)",
+        "certified_by": "Textile Exchange",
+        "certificate_number": "OCS-2023-789",
+        "valid_until": "2025-08-31"
+      }
+    ]
+  },
+  "social_impact": {
+    "fair_trade": {
+      "certified": true,
+      "certification_body": "Fair Trade India",
+      "community_projects": [
+        "Local hemp farming support",
+        "Artisan skill development"
+      ]
+    },
+    "worker_welfare": {
+      "fair_wages": true,
+      "safe_working_conditions": true,
+      "training_programs": [
+        "Bag construction techniques",
+        "Quality control"
+      ]
+    },
+    "community_impact": {
+      "local_employment": 8,
+      "skill_development": [
+        "Hemp processing",
+        "Canvas construction"
+      ]
+    }
+  },
+  "metadata": {
+    "created_at": "2024-10-30T11:00:00.000Z",
+    "updated_at": "2024-10-30T11:00:00.000Z",
+    "version": "1.0.0",
+    "status": "published",
+    "seo": {
+      "meta_title": "Hemp Canvas Messenger Bag - Sustainable Professional Laptop Bag",
+      "meta_description": "Durable hemp canvas messenger bag with leather accents. Perfect for professionals seeking sustainable, stylish laptop bags. Handcrafted with organic materials.",
+      "keywords": [
+        "hemp messenger bag",
+        "sustainable laptop bag",
+        "canvas messenger bag",
+        "eco-friendly bag",
+        "professional bag",
+        "handcrafted bag"
+      ]
+    }
+  }
+}

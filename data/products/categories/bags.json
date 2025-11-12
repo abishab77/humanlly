@@ -1,0 +1,31 @@
+{
+  "id": "bags",
+  "name": "Bags & Accessories",
+  "description": "Functional and stylish bags made from sustainable materials like hemp, organic cotton, and upcycled fabrics",
+  "subcategories": [
+    "messenger-bags",
+    "tote-bags",
+    "backpacks",
+    "crossbody-bags",
+    "clutches",
+    "wallets",
+    "pouches"
+  ],
+  "default_attributes": {
+    "basic_info": {
+      "category": "bags"
+    },
+    "care_instructions": {
+      "washing": {
+        "cycle": "hand-wash",
+        "special_instructions": "Spot clean only with mild soap"
+      },
+      "drying": {
+        "method": "air-dry"
+      }
+    },
+    "sustainability_metrics": {
+      "eco_score": 85
+    }
+  }
+}

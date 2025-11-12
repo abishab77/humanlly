@@ -1,0 +1,414 @@
+{
+  "id": "organic-cotton-saree-indigo",
+  "basic_info": {
+    "name": "Organic Cotton Indigo Saree",
+    "short_description": "Hand-woven organic cotton saree with traditional indigo dyeing, crafted by artisans in Rajasthan",
+    "description": "This exquisite saree represents the perfect blend of traditional craftsmanship and sustainable fashion. Hand-woven from 100% organic cotton and dyed using natural indigo, each piece tells a story of centuries-old textile traditions. The intricate patterns are created using traditional resist-dyeing techniques, making each saree unique. Perfect for special occasions or everyday elegance, this saree embodies the spirit of conscious fashion.",
+    "category": "clothing",
+    "subcategory": "sarees",
+    "tags": [
+      "organic",
+      "handwoven",
+      "indigo",
+      "traditional",
+      "sustainable",
+      "cotton",
+      "artisan-made",
+      "rajasthani"
+    ],
+    "sku": "HWL-SAR-IND-001"
+  },
+  "visual_content": {
+    "primary_image": {
+      "url": "/images/products/organic-cotton-saree-indigo/primary.jpg",
+      "alt": "Organic Cotton Indigo Saree - Front View",
+      "caption": "Hand-woven organic cotton saree with traditional indigo patterns"
+    },
+    "gallery_images": [
+      {
+        "url": "/images/products/organic-cotton-saree-indigo/detail-1.jpg",
+        "alt": "Close-up of indigo dye patterns",
+        "caption": "Intricate indigo resist-dye patterns",
+        "type": "detail"
+      },
+      {
+        "url": "/images/products/organic-cotton-saree-indigo/lifestyle-1.jpg",
+        "alt": "Model wearing the saree",
+        "caption": "Elegant styling for modern occasions",
+        "type": "lifestyle"
+      },
+      {
+        "url": "/images/products/organic-cotton-saree-indigo/texture-1.jpg",
+        "alt": "Fabric texture close-up",
+        "caption": "Soft organic cotton weave texture",
+        "type": "texture"
+      }
+    ],
+    "videos": [
+      {
+        "url": "/videos/products/organic-cotton-saree-indigo/artisan-story.mp4",
+        "thumbnail": "/images/products/organic-cotton-saree-indigo/video-thumb-1.jpg",
+        "title": "Meet the Artisan: Indigo Dyeing Process",
+        "duration": 120,
+        "type": "behind-scenes"
+      }
+    ]
+  },
+  "product_details": {
+    "dimensions": {
+      "length": 550,
+      "width": 110,
+      "unit": "cm"
+    },
+    "weight": {
+      "value": 400,
+      "unit": "g"
+    },
+    "colors": [
+      {
+        "name": "Natural Indigo Blue",
+        "hex_code": "#1e3a8a",
+        "available": true
+      },
+      {
+        "name": "Deep Indigo",
+        "hex_code": "#1e1b4b",
+        "available": true
+      }
+    ],
+    "patterns": [
+      "Geometric resist patterns",
+      "Traditional Rajasthani motifs",
+      "Tie-dye borders"
+    ],
+    "style_features": [
+      "Unstitched drape",
+      "Contrast blouse piece included",
+      "Traditional border design",
+      "Natural indigo dye"
+    ]
+  },
+  "materials_composition": {
+    "primary_material": {
+      "name": "Organic Cotton",
+      "percentage": 100,
+      "origin": "Rajasthan, India",
+      "certification": "GOTS Certified"
+    },
+    "fabric_properties": {
+      "breathability": "high",
+      "stretch": "none",
+      "durability": "high",
+      "water_resistance": false,
+      "texture": "Soft, natural weave"
+    },
+    "yarn_details": {
+      "count": "40s",
+      "twist": "Medium twist",
+      "construction": "Plain weave"
+    }
+  },
+  "sustainability_metrics": {
+    "eco_score": 92,
+    "carbon_footprint": {
+      "total_kg_co2": 2.8,
+      "breakdown": {
+        "material_production": 1.2,
+        "manufacturing": 0.8,
+        "transportation": 0.8
+      }
+    },
+    "water_usage": {
+      "total_liters": 85,
+      "water_recycled_percentage": 70
+    },
+    "waste_reduction": {
+      "zero_waste_production": true,
+      "recycled_content_percentage": 0,
+      "recyclable_percentage": 100
+    },
+    "certifications": [
+      {
+        "name": "GOTS (Global Organic Textile Standard)",
+        "issuer": "Control Union",
+        "certificate_url": "/certificates/gots-certificate.pdf",
+        "expiry_date": "2025-12-31"
+      },
+      {
+        "name": "Fair Trade Certified",
+        "issuer": "Fair Trade USA",
+        "certificate_url": "/certificates/fairtrade-certificate.pdf",
+        "expiry_date": "2025-06-30"
+      }
+    ]
+  },
+  "size_specifications": {
+    "available_sizes": [
+      {
+        "size": "Standard",
+        "measurements": {
+          "length": 550,
+          "width": 110,
+          "unit": "cm"
+        },
+        "fit_description": "Traditional saree draping - fits all sizes",
+        "stock_quantity": 15
+      }
+    ],
+    "fit_guide": {
+      "fit_type": "regular",
+      "model_stats": {
+        "height": "5'6\"",
+        "wearing_size": "Standard"
+      }
+    }
+  },
+  "care_instructions": {
+    "washing": {
+      "temperature": "Cold water (below 30°C)",
+      "cycle": "gentle",
+      "detergent_type": "Mild, eco-friendly detergent",
+      "special_instructions": "Wash separately for first few washes to prevent color bleeding. Turn inside out before washing."
+    },
+    "drying": {
+      "method": "air-dry",
+      "special_instructions": "Dry in shade away from direct sunlight to preserve color. Hang carefully to maintain shape."
+    },
+    "ironing": {
+      "temperature": "medium",
+      "steam": true,
+      "special_instructions": "Iron on reverse side while slightly damp for best results. Use pressing cloth for delicate areas."
+    },
+    "dry_cleaning": {
+      "recommended": false,
+      "special_instructions": "Hand washing preferred to maintain natural dye integrity"
+    },
+    "storage": {
+      "method": "folding",
+      "climate_requirements": "Cool, dry place",
+      "special_instructions": "Store with natural moth repellents like neem leaves. Avoid plastic bags; use cotton storage bags."
+    },
+    "care_symbols": [
+      {
+        "symbol": "🧊",
+        "meaning": "Cold wash only"
+      },
+      {
+        "symbol": "☀️",
+        "meaning": "Dry in shade"
+      },
+      {
+        "symbol": "🔥",
+        "meaning": "Medium iron temperature"
+      }
+    ]
+  },
+  "manufacturing_info": {
+    "manufacturer": {
+      "name": "Rajasthani Handloom Collective",
+      "location": "Jaipur, Rajasthan, India",
+      "certifications": [
+        "Fair Trade Certified",
+        "GOTS Certified",
+        "Handloom Mark"
+      ],
+      "contact_info": "info@rajhandloom.in"
+    },
+    "production_details": {
+      "technique": "Traditional handloom weaving with natural indigo dyeing",
+      "machinery_used": [
+        "Traditional pit loom",
+        "Spinning wheel (charkha)",
+        "Natural dye vats"
+      ],
+      "production_time": "14 days",
+      "batch_size": 20
+    },
+    "artisan_story": {
+      "artisan_name": "Kamala Devi",
+      "experience_years": 25,
+      "specialty": "Indigo dyeing and traditional weaving",
+      "story": "Kamala Devi learned the art of indigo dyeing from her grandmother and has been perfecting this ancient craft for over two decades. She leads a collective of 12 women artisans who preserve traditional Rajasthani textile techniques while earning fair wages for their skilled work.",
+      "photo": "/images/artisans/kamala-devi.jpg"
+    },
+    "quality_control": {
+      "inspection_points": [
+        "Yarn quality check",
+        "Weave consistency",
+        "Color fastness test",
+        "Finish quality",
+        "Overall appearance"
+      ],
+      "quality_standards": [
+        "GOTS quality parameters",
+        "Handloom certification standards",
+        "Color fastness grade 4+"
+      ],
+      "defect_rate": 2
+    }
+  },
+  "pricing_availability": {
+    "base_price": 185,
+    "currency": "USD",
+    "pricing_tiers": [
+      {
+        "quantity_min": 1,
+        "quantity_max": 2,
+        "price": 185,
+        "discount_percentage": 0
+      },
+      {
+        "quantity_min": 3,
+        "quantity_max": 5,
+        "price": 166.5,
+        "discount_percentage": 10
+      },
+      {
+        "quantity_min": 6,
+        "quantity_max": 999,
+        "price": 148,
+        "discount_percentage": 20
+      }
+    ],
+    "availability": {
+      "in_stock": true,
+      "stock_level": "medium",
+      "pre_order": false,
+      "made_to_order": true,
+      "lead_time_days": 14
+    },
+    "shipping": {
+      "weight_kg": 0.5,
+      "dimensions_cm": {
+        "length": 30,
+        "width": 25,
+        "height": 5
+      },
+      "shipping_class": "standard",
+      "fragile": false
+    }
+  },
+  "quality_certifications": {
+    "textile_standards": [
+      {
+        "standard": "Global Organic Textile Standard (GOTS)",
+        "certified_by": "Control Union Certifications",
+        "certificate_number": "CU-GOTS-2023-001",
+        "valid_until": "2025-12-31",
+        "certificate_url": "/certificates/gots-organic-cotton-saree.pdf"
+      },
+      {
+        "standard": "Handloom Mark",
+        "certified_by": "Development Commissioner for Handlooms",
+        "certificate_number": "HM-RJ-2023-456",
+        "valid_until": "2025-03-31",
+        "certificate_url": "/certificates/handloom-mark.pdf"
+      }
+    ],
+    "safety_certifications": [
+      {
+        "certification": "Oeko-Tex Standard 100",
+        "standard": "Tested for harmful substances",
+        "test_results": "/certificates/oeko-tex-test-results.pdf"
+      }
+    ],
+    "quality_awards": [
+      {
+        "award_name": "Best Traditional Textile 2023",
+        "issuing_body": "India Handloom Awards",
+        "year": 2023,
+        "description": "Recognized for excellence in traditional indigo dyeing techniques"
+      }
+    ]
+  },
+  "social_impact": {
+    "fair_trade": {
+      "certified": true,
+      "certification_body": "Fair Trade USA",
+      "premium_paid": 15,
+      "community_projects": [
+        "Women's literacy program",
+        "Healthcare access initiative",
+        "Artisan skill development"
+      ]
+    },
+    "worker_welfare": {
+      "fair_wages": true,
+      "safe_working_conditions": true,
+      "training_programs": [
+        "Traditional weaving techniques",
+        "Natural dyeing methods",
+        "Quality control standards",
+        "Business skills development"
+      ],
+      "benefits_provided": [
+        "Health insurance",
+        "Paid leave",
+        "Child care support",
+        "Retirement savings plan"
+      ]
+    },
+    "community_impact": {
+      "local_employment": 12,
+      "skill_development": [
+        "Handloom weaving",
+        "Natural dyeing",
+        "Pattern design",
+        "Quality assessment"
+      ],
+      "community_investments": [
+        "Local school infrastructure",
+        "Clean water access",
+        "Women's empowerment programs"
+      ],
+      "cultural_preservation": "Preserving traditional Rajasthani indigo dyeing and handloom weaving techniques passed down through generations"
+    },
+    "supply_chain_transparency": {
+      "traceability_score": 95,
+      "supplier_audits": true,
+      "public_supplier_list": true
+    }
+  },
+  "metadata": {
+    "created_at": "2024-10-30T10:30:00.000Z",
+    "updated_at": "2024-10-30T15:45:00.000Z",
+    "version": "1.0.0",
+    "status": "published",
+    "seo": {
+      "meta_title": "Organic Cotton Indigo Saree - Handwoven Traditional Indian Textile",
+      "meta_description": "Beautiful handwoven organic cotton saree with natural indigo dye. GOTS certified, fair trade, made by Rajasthani artisans. Sustainable fashion at its finest.",
+      "keywords": [
+        "organic cotton saree",
+        "indigo saree",
+        "handwoven saree",
+        "sustainable fashion",
+        "fair trade clothing",
+        "rajasthani textile",
+        "natural dye",
+        "traditional saree"
+      ],
+      "canonical_url": "https://wovenwithlove.com/products/organic-cotton-saree-indigo"
+    },
+    "analytics": {
+      "track_inventory": true,
+      "track_performance": true,
+      "custom_events": [
+        "artisan_story_view",
+        "care_instructions_view",
+        "sustainability_metrics_view"
+      ]
+    },
+    "localization": {
+      "default_language": "en",
+      "available_languages": ["en", "hi"],
+      "translations": {
+        "hi": {
+          "basic_info": {
+            "name": "जैविक कपास इंडिगो साड़ी",
+            "description": "पारंपरिक हस्तशिल्प और टिकाऊ फैशन का सही मिश्रण..."
+          }
+        }
+      }
+    }
+  }
+}

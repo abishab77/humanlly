@@ -1,0 +1,30 @@
+{
+  "id": "clothing",
+  "name": "Clothing",
+  "description": "Sustainable and ethically-made clothing items including traditional and contemporary designs",
+  "subcategories": [
+    "sarees",
+    "kurtas",
+    "dresses",
+    "shirts",
+    "pants",
+    "skirts",
+    "jackets"
+  ],
+  "default_attributes": {
+    "basic_info": {
+      "category": "clothing"
+    },
+    "care_instructions": {
+      "washing": {
+        "cycle": "gentle"
+      },
+      "drying": {
+        "method": "air-dry"
+      }
+    },
+    "sustainability_metrics": {
+      "eco_score": 80
+    }
+  }
+}

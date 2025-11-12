@@ -1,0 +1,24 @@
+{
+  "all": [
+    "organic-cotton-saree-indigo",
+    "hemp-canvas-messenger-bag"
+  ],
+  "categories": {
+    "clothing": [
+      "organic-cotton-saree-indigo"
+    ],
+    "bags": [
+      "hemp-canvas-messenger-bag"
+    ]
+  },
+  "status": {
+    "published": [
+      "organic-cotton-saree-indigo",
+      "hemp-canvas-messenger-bag"
+    ],
+    "draft": [],
+    "review": [],
+    "archived": []
+  },
+  "last_updated": "2024-10-30T12:30:00.000Z"
+}
