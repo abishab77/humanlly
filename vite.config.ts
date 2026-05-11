@@ -7,6 +7,15 @@ export default defineConfig(() => ({
   server: {
     host: "::",
     port: 8080,
+     strictPort: true,
+  cors: true,
+  hmr: {
+    clientPort: 443,
+  },
+    allowedHosts: [
+      "untravelling-yuri-flirtingly.ngrok-free.dev", // ngrok url
+     
+    ],
   },
   plugins: [react()],
   resolve: {

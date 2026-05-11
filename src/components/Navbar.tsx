@@ -46,7 +46,7 @@ const Navbar = () => {
                 key={link.path}
                 to={link.path}
                 className={`text-sm font-medium transition-colors ${
-                  link.name === "Humanlly+" 
+                  link.highlighted
                     ? "text-secondary hover:text-accent font-semibold" 
                     : location.pathname === link.path
                       ? "text-primary"
@@ -65,7 +65,7 @@ const Navbar = () => {
               </Link>
             ))}
             <Button variant="default" size="sm" asChild>
-              <Link to="/collections">Our Products</Link>
+              <Link to="/products">Our Products</Link>
             </Button>
           </div>
 
@@ -92,7 +92,7 @@ const Navbar = () => {
                   key={link.path}
                   to={link.path}
                   className={`text-sm font-medium transition-colors ${
-                    link.name === "Humanlly+" 
+                    link.highlighted
                       ? "text-secondary hover:text-accent font-semibold" 
                       : location.pathname === link.path
                         ? "text-primary"
@@ -110,7 +110,7 @@ const Navbar = () => {
                 </Link>
               ))}
               <Button variant="default" size="sm" asChild className="w-full">
-                <Link to="/collections" onClick={() => setIsMobileMenuOpen(false)}>
+                <Link to="/products" onClick={() => setIsMobileMenuOpen(false)}>
                   Our Products
                 </Link>
               </Button>

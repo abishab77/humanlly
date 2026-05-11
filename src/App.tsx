@@ -7,6 +7,9 @@ import ScrollToTop from "@/components/ScrollToTop";
 import CatalogDownload from "@/components/CatalogDownload";
 import Index from "./pages/Index";
 import Collections from "./pages/Collections";
+import Sectors from "./pages/Sectors";
+import Products from "./pages/Products";
+import Portfolio from "./pages/Portfolio";
 import Blog from "./pages/Blog";
 import Careers from "./pages/Careers";
 import HumanlllyPlus from "./pages/HumanlllyPlus";
@@ -29,6 +32,9 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/collections" element={<Collections />} />
+          <Route path="/sectors" element={<Sectors />} />
+          <Route path="/products" element={<Products />} />
+          <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/careers" element={<Careers />} />
           <Route path="/humanlly-plus" element={<HumanlllyPlus />} />

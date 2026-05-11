@@ -227,10 +227,11 @@ export const siteContent = {
   navigation: {
     main: [
       { name: "Home", path: "/" },
-      { name: "Collections", path: "/collections" },
-      { name: "Blog", path: "/blog" },
-      { name: "Careers", path: "/careers" },
-      { name: "Humanlly+", path: "/humanlly-plus" }
+      { name: "Sectors", path: "/sectors" },
+      { name: "Portfolio", path: "/portfolio" },
+      { name: "Corporate Gifting", path: "/corporate-gifting", highlighted: true },
+      { name: "Humanlly+", path: "/humanlly-plus", highlighted: true },
+      { name: "Blog", path: "/blog" }
     ],
     categories: [
       { name: "Our Product", link: "/collections" },

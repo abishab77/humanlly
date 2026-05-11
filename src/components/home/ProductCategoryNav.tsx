@@ -6,7 +6,7 @@ const ProductCategoryNav = () => {
   const navRef = useRef<HTMLDivElement>(null);
   
   const categories = [
-    { name: "Our Product", link: "/collections" },
+    { name: "Our Services", link: "/collections" },
     { name: "T-Shirts", link: "/collections#tshirts" },
     { name: "Uniforms", link: "/collections#uniforms" },
     { name: "Corporate Wear", link: "/collections#corporate" },
