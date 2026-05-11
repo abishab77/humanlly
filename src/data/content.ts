@@ -243,7 +243,8 @@ export const siteContent = {
     footer: {
       services: [
         "Retailer Solutions",
-        "Corporate Wear", 
+        "Corporate Wear",
+        "Corporate Gifting",
         "Festive Collection",
         "Advanced Textiles"
       ]

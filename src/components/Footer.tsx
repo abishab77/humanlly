@@ -12,21 +12,29 @@ const Footer = () => {
   const serviceLinks: Record<string, string> = {
     "Retailer Solutions": "#casual",
     "Corporate Wear": "#corporate",
+    "Corporate Gifting": "/corporate-gifting",
     "Festive Collection": "#festive",
     "Advanced Textiles": "#advanced"
   };
 
   const handleServiceClick = (service: string, e: React.MouseEvent) => {
     e.preventDefault();
-    const hash = serviceLinks[service] || "";
+    const link = serviceLinks[service] || "";
     
-    // Navigate to collections page with hash
-    navigate(`/collections${hash}`);
+    // If it's a full path (starts with /), navigate directly
+    if (link.startsWith('/')) {
+      navigate(link);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    
+    // Otherwise, navigate to collections page with hash
+    navigate(`/collections${link}`);
     
     // Wait for navigation, then scroll to section
     setTimeout(() => {
-      if (hash) {
-        const element = document.querySelector(hash);
+      if (link) {
+        const element = document.querySelector(link);
         if (element) {
           element.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
@@ -104,7 +112,7 @@ const Footer = () => {
               {navigation.footer.services.map((service, index) => (
                 <li key={index}>
                   <a
-                    href={`/collections${serviceLinks[service] || ""}`}
+                    href={serviceLinks[service]?.startsWith('/') ? serviceLinks[service] : `/collections${serviceLinks[service] || ""}`}
                     onClick={(e) => handleServiceClick(service, e)}
                     className="text-primary-foreground/80 hover:text-primary-foreground transition-colors cursor-pointer"
                   >

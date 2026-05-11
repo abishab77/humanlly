@@ -15,6 +15,7 @@ import Careers from "./pages/Careers";
 import HumanlllyPlus from "./pages/HumanlllyPlus";
 import RetailerSolutions from "./pages/RetailerSolutions";
 import CorporateWear from "./pages/CorporateWear";
+import CorporateGifting from "./pages/CorporateGifting";
 import FestiveCollection from "./pages/FestiveCollection";
 import AdvancedTextiles from "./pages/AdvancedTextiles";
 import NotFound from "./pages/NotFound";
@@ -40,6 +41,7 @@ const App = () => (
           <Route path="/humanlly-plus" element={<HumanlllyPlus />} />
           <Route path="/retailer-solutions" element={<RetailerSolutions />} />
           <Route path="/corporate-wear" element={<CorporateWear />} />
+          <Route path="/corporate-gifting" element={<CorporateGifting />} />
           <Route path="/festive-collection" element={<FestiveCollection />} />
           <Route path="/advanced-textiles" element={<AdvancedTextiles />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
